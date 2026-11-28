@@ -6,18 +6,18 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 8 | 27 |
 | Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 | 15 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 120 | 203 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 126 | 209 |
 | FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 17 | 39 |
 | Elektronik harp |  |  |  |  |  |  |  | 11 | 13 | 24 |
-| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 38 | 86 |
-| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 105 | 185 |
-| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 26 | 47 |
+| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 39 | 87 |
+| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 108 | 188 |
+| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 28 | 49 |
 | Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 13 | 35 |
-| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 58 | 100 |
-| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 2 | 19 |
+| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 62 | 104 |
+| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 3 | 20 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 | 5 |
-| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 12 | 26 |
-| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 216 | 377 | 661 |
+| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 13 | 27 |
+| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 407 | 692 |
 
 ## Her konunun arşivdeki en eski haberi
 
