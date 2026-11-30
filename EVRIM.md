@@ -2,22 +2,22 @@
 
 Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Sayı haftadan haftaya artıyorsa o teknoloji sahada yayılıyor ya da yeni bir aşamaya geçiyor demektir. Veri derlemenin başladığı günden itibaren birikir; ilk haftalar eksiktir.
 
-| Konu | H40 | H41 | H42 | H43 | H44 | H45 | H46 | H47 | H48 | Toplam |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 9 | 28 |
-| Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 | 15 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 136 | 219 |
-| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 40 |
-| Elektronik harp |  |  |  |  |  |  |  | 11 | 13 | 24 |
-| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 45 | 93 |
-| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 111 | 191 |
-| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 35 | 56 |
-| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 15 | 37 |
-| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 68 | 110 |
-| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 6 | 23 |
-| Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 | 5 |
-| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 14 | 28 |
-| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 435 | 720 |
+| Konu | H40 | H41 | H42 | H43 | H44 | H45 | H46 | H47 | H48 | H49 | Toplam |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 9 | 1 | 29 |
+| Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 |  | 15 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 138 | 10 | 231 |
+| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 2 | 42 |
+| Elektronik harp |  |  |  |  |  |  |  | 11 | 13 |  | 24 |
+| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 5 | 101 |
+| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 112 | 3 | 195 |
+| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 3 | 60 |
+| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 15 | 2 | 39 |
+| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 70 | 2 | 114 |
+| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 6 | 1 | 24 |
+| Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 |  | 5 |
+| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 1 | 30 |
+| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 445 | 40 | 770 |
 
 ## Her konunun arşivdeki en eski haberi
 
