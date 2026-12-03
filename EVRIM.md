@@ -6,18 +6,18 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 10 | 2 | 31 |
 | Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 | 1 | 16 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 139 | 43 | 265 |
-| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 3 | 43 |
-| Elektronik harp |  |  |  |  |  |  |  | 11 | 15 | 2 | 28 |
-| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 25 | 121 |
-| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 20 | 215 |
-| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 8 | 65 |
-| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 15 | 5 | 42 |
-| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 70 | 10 | 122 |
-| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 7 | 5 | 29 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 139 | 57 | 279 |
+| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 4 | 44 |
+| Elektronik harp |  |  |  |  |  |  |  | 11 | 15 | 13 | 39 |
+| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 36 | 132 |
+| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 43 | 238 |
+| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 15 | 72 |
+| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 15 | 11 | 48 |
+| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 72 | 19 | 133 |
+| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 8 | 10 | 35 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 |  | 5 |
-| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 8 | 37 |
-| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 459 | 187 | 931 |
+| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 11 | 40 |
+| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 462 | 283 | 1030 |
 
 ## Her konunun arşivdeki en eski haberi
 
