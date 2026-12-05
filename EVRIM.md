@@ -6,18 +6,18 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 10 | 3 | 32 |
 | Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 | 1 | 16 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 140 | 78 | 301 |
-| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 7 | 47 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 140 | 80 | 303 |
+| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 10 | 50 |
 | Elektronik harp |  |  |  |  |  |  |  | 11 | 15 | 19 | 45 |
-| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 49 | 145 |
-| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 80 | 275 |
-| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 22 | 79 |
-| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 16 | 15 | 53 |
-| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 73 | 34 | 149 |
-| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 8 | 12 | 37 |
+| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 51 | 147 |
+| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 83 | 278 |
+| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 26 | 83 |
+| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 16 | 16 | 54 |
+| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 75 | 35 | 152 |
+| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 8 | 13 | 38 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 |  | 5 |
-| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 18 | 47 |
-| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 464 | 391 | 1140 |
+| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 19 | 48 |
+| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 410 | 1161 |
 
 ## Her konunun arşivdeki en eski haberi
 
