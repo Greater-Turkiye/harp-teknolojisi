@@ -4,20 +4,20 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 
 | Konu | H40 | H41 | H42 | H43 | H44 | H45 | H46 | H47 | H48 | H49 | Toplam |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 10 | 3 | 32 |
+| Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 10 | 4 | 33 |
 | Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 | 1 | 16 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 140 | 80 | 303 |
-| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 18 | 10 | 50 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 140 | 84 | 307 |
+| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 19 | 11 | 52 |
 | Elektronik harp |  |  |  |  |  |  |  | 11 | 15 | 19 | 45 |
-| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 51 | 147 |
-| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 83 | 278 |
-| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 26 | 83 |
-| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 16 | 16 | 54 |
-| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 75 | 35 | 152 |
+| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 53 | 149 |
+| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 91 | 286 |
+| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 30 | 87 |
+| Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 16 | 18 | 56 |
+| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 75 | 39 | 156 |
 | Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 8 | 13 | 38 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 |  | 5 |
 | Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 19 | 48 |
-| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 410 | 1161 |
+| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 438 | 1189 |
 
 ## Her konunun arşivdeki en eski haberi
 
