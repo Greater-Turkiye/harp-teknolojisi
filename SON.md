@@ -1,86 +1,96 @@
-# Harp teknolojisi — 2026-12-12
+# Harp teknolojisi — 2026-12-13
 
-Bugün derlenen **63** haber, konuya göre. Başlıklar kaynağın kendi dilindedir; her satır kaynağa bağlanır. Bu bir derlemedir, doğrulama değildir: bir iddia ancak birden çok bağımsız kaynakla güç kazanır.
+Bugün derlenen **66** haber, konuya göre. Başlıklar kaynağın kendi dilindedir; her satır kaynağa bağlanır. Bu bir derlemedir, doğrulama değildir: bir iddia ancak birden çok bağımsız kaynakla güç kazanır.
 
 ## Öne çıkanlar
 
-- [China showcases thousand-drone swarm battle in counter-drone demo](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0RWRWo4WG1sYUlUcnZYTmdTS2tzVFV3a205bUt2RTItQVMzcnY1d3BEWV9NZ3Z6OXN2NHIxOGJDM2ptd0hBQWd1WG9QTmJQQ3pRWTFKV3h0TzY3ZnBOOWEySEtxQXlBcVEtQy1GdjFYUVpMVjFyam9QbGlKbkVraHo3aWRBZVlnTXhkaEVhdjk?oc=5) — Interesting Engineering
-- [U.S. Army awards D-Fend $200 million for drone-hijacking defense tech](https://defence-blog.com/u-s-army-awards-d-fend-200-million-for-drone-hijacking-defense-tech/) — Defence Blog
-- [Denmark Selects ORIGIN BLAZE Autonomous Interceptor Drone](https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXdEY2w5aEVxZTEtUXd6bEJ1bk5raGYzLW5jZ0pXYWcwSkphWll0ZFZXc08xc0duanR4RTFqS0RJM3hmdzBDUFNIakh5YlVpS0d2QkR2c21vbXNxU1JhVmxaYmJtWTcxV2RXclkwTk1IQmFKRFlMUzE5R0lhaTRiSF9ZbEJpa0N3LUtKT0xMb3RNTTNEc2U0VEM2X2JPWjBUa2xzTkVTN0k5SGtWQk56eFVVNENNdw?oc=5) — Joint Forces News
-- [Latvia Trains New Drone-Hunting Platoon With Live Explosive Interceptors](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcDg4VGdPSXB6dVRQQUcyd094RWJkaXBHVXh4dmwzbnUwcE5fV2sxY0xlUmJWZ0o3RTNRRVl3OTk1SWVfRHFZWVZ0aE5sem1QUFdoRzA5QzlXX1VDT09kdU5EZzBZM1JfZHItaG0yenBRNUlULXVMYnprejJ2SE85ZjlZVFQyNDdWdy16NTJkSFNDaG1mT2JLQlI3M19TWnZOWXZnc0Z5VjNhWWJuclhaRA?oc=5) — The Defense Post
-- [NDAA Stall Holds Up Hegseth's Drone Command Powers, Interceptor Buys](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2NTTUhqN2xjczZOQnR5MkJQNmQzLUNoWUYtS2lnVkhBTnZuX3B4bmR2YlVuUFpoT0JYQ05NWF9yVXl4RnIwSFBfSktjZ2NERkZGTXZweGF6ZlBLTllObkpmZlhGclF4VEppM1JQM3o4a1huNnFOZzg1dkxEY2lxT1dJdm1yQmJHdGF6YlFNcklzYmo0WVpHRWFvQQ?oc=5) — DroneXL
+- [Ukraine’s defence ministry says AI-enabled ground robots completed frontline missions in a world first](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2Q1aURJcVhST1NHRDlPcXN1MEV3WTlYVzRRRVBvbVAzZDhJeTJZUndObGJYb2lfdHgzTWZCQ3h1a0J5WHBEcmJ3OVFiZVE5ODBzcmlIU3BsbHhFTERCdl9CdU5kb1VYNzRSZVNzMm1tNDRGTV94QzdrSmdOY1B6ZGxCdWd2UlJpS0MzODFqVG1ONmhOQUs2anFaT0JHV2VZTWI3T0paTHNucmNwa0RCV2IwNkVvRVdnSlZyb05qbFdwWFU4N0JScU93?oc=5) — Defence Industry Europe
+- [Ukrainian ground robots ran a 17-hour route and a 20 km one, both with AI at the wheel, Ukraine’s Defense Ministry says](https://euromaidanpress.com/2026/12/13/ukrainian-ground-robots-ran-a-17-hour-route-and-a-20-km-one-both-with-ai-at-the-wheel-ukraines-defense-ministry-says/) — Euromaidan Press
+- [China shows 610 interceptor drones stopping a 400-drone swarm at Zhuhai](https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2MyeXBLUDFBaHd1UllhVWxVQTQ0bEQ3SmlESl9HYUd3aWctUk5fcUs3UmhRa0JNbGwyOC16U0ZrSjI0UGowQzZTczc3WUE5YXJOYmgtVU1RWENjYVBIbEpjajZmd0tmMTJaZmh3LS1yeDdZQW5hcWNyQjJCN2RhTFM4RDFfSzY3TXk2VE1abHpUek5yeUZj?oc=5) — MLQ.ai
+- [U.S. Marines train with Rogue 1 kamikaze drone in California](https://defence-blog.com/u-s-marines-train-with-rogue-1-kamikaze-drone-in-california/) — Defence Blog
+- [Inside the Mind of a Ukrainian AI Interceptor Drone](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zVTlQX2U5MTVTN0xLeDB4Zy1GU2hZd0ZvUl9mejFaTHpSV2VxV29WZ1dUNUZkUVBsTU00RTNxaXllZEZndF83MEhWcXB5OG9VanBrLWNQOXdCZTZTQWR6S1Y4QlVaeVJhTmEyeG0zNnY?oc=5) — Eyes Only with Wes O'Donnell
+
+## Fiber optik dronlar
+_Radyo yaymaz: karıştırıcı ve RF dedektörü işe yaramaz_
+
+- [Fiber-optic drone debris found in flour from Ukraine’s Kharkiv region, local official says](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0JUeTlVV1ZuMnVUY2paSjlHLXhIVGktWDRKUGV1bVgzN0F4RUlsT0RiQmJKSlljME1ZLWR5SEhPQk9YSkVHTXJWQnRiNXNYMzlISEJJOVQyZTlyTFRXX0lGaWxraVlETEk4ODJXcG1lOHRJeXl1LV9GTThCMDBscVRhYUhCaERrU3hrRFA4VXpkMHNXaUxmR3U0cWVpcXFIVGYwUGtaZHVLYmNtVUZhLVpwOHg4am9iTk4wWmJkQm7SAcYBQVVfeXFMTlpTdms1MGIwRUQ5ZXRvVU90c3RFXzJELVlOcENGdXBGY21CcFhTU2IzbGFaQzFSczJ1OXhHc29peENvdWFRY2o5MDU2ZDdZYjZRajhkTjVzanQyVHZwdFVEX1FWemRObTV1Z01IZTF6UmlFRWV3eFNodWRFY3drdjBnTGxvRTJLQ0dyU1hVbFZlRWFuUkxFWHVYZTlOUTZ6eXZDSC1FUXlCNjNTVUM5MERURlpqMGIxRzRLMWwzYjZRU1RGcXlB?oc=5) — Hromadske · 2026-12-13
+- [Fiber-Optic Particles Found in Flour Made from Kharkiv Wheat](https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnlHUTAxVWxlT3NLZHRkdkJDX3kxNERwZ0p2RlpNS21YZGFrTE80aWJuWnRtV1EzZkVsXzFBZGFUM1ZORl9oWExLZ25mdkY0YnV4Q3hfc1FSOHpLR29MbWlsVUpUVmlhNXZlbjBrSVpPbl93YXJ6MnBiaVRJOFQ3c09Pd0ZwZk03bjA2RVNrOFlhZGc?oc=5) — Новини аграрного бізнесу · 2026-12-10
 
 ## Önleyici dronlar ve ucuz hava savunma
 _Milyon dolarlık füze yerine birkaç bin dolarlık dron Shahed düşürüyor_
 
-- [China showcases thousand-drone swarm battle in counter-drone demo](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0RWRWo4WG1sYUlUcnZYTmdTS2tzVFV3a205bUt2RTItQVMzcnY1d3BEWV9NZ3Z6OXN2NHIxOGJDM2ptd0hBQWd1WG9QTmJQQ3pRWTFKV3h0TzY3ZnBOOWEySEtxQXlBcVEtQy1GdjFYUVpMVjFyam9QbGlKbkVraHo3aWRBZVlnTXhkaEVhdjk?oc=5) — Interesting Engineering · 2026-12-12
-- [U.S. Army awards D-Fend $200 million for drone-hijacking defense tech](https://defence-blog.com/u-s-army-awards-d-fend-200-million-for-drone-hijacking-defense-tech/) — Defence Blog · 2026-12-12
-- [Denmark Selects ORIGIN BLAZE Autonomous Interceptor Drone](https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXdEY2w5aEVxZTEtUXd6bEJ1bk5raGYzLW5jZ0pXYWcwSkphWll0ZFZXc08xc0duanR4RTFqS0RJM3hmdzBDUFNIakh5YlVpS0d2QkR2c21vbXNxU1JhVmxaYmJtWTcxV2RXclkwTk1IQmFKRFlMUzE5R0lhaTRiSF9ZbEJpa0N3LUtKT0xMb3RNTTNEc2U0VEM2X2JPWjBUa2xzTkVTN0k5SGtWQk56eFVVNENNdw?oc=5) — Joint Forces News · 2026-12-10
-- [Ukraine says an AI interceptor drone downed a jet Geran-5 head-on](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0t0anRMd3B1TWFIeU9jVVJaNm9EU3FibHFTbHZrdkY4S3lKc1FUSzA4bUc0Rkd6ZVVNbG1lbmp2d1hpWlMwWm5tX0hPR1NqUGVxZ2k4VHJJOXBLSkR2VXZQSVE4MTF2Rk9yeVRTZDBOYTlET3VVUjFUdi11bzdad2p5Q1pZTUZaZXlmZVl1MA?oc=5) — MLQ.ai · 2026-12-12
-- [Ukraine's AI Drone Interceptor: How It Hit Geran-5](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFo2M3JuQ09rQnJPdXZmMlE1azExSF9oNm1zcG0wVkFsUHBhNTNsTXZaSkR5cU12OVJXMjV4VFhoUEtMUElPcTZqcXN5NnlpUUZfekRTZl9Wdy1NYm1kdFJHU3RkVFpDZTQ1NVhqR3ZHVndKLXBYYzdldXQ5OXBIX2FuS3BrWkZraTkwaHk1cXVSQTBvbDJyVDdlRXJLanQtQUY3aTZZMlZqTE1pUHZ3c3hKWENDQVF5d3ZSQmdB?oc=5) — KarloBag.eu · 2026-12-12
-- [SAFE Perimeter joins JIATF-401 C-UAS marketplace](https://www.unmannedairspace.info/counter-uas-systems-and-policies/safe-perimeter-joins-jiatf-401-c-uas-marketplace/) — Unmanned Airspace · 2026-12-12
-- [Zen Technologies shares jump as company unveils VYOMRAK drone interceptor at Raksha Expo 2026](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLWJKa3hnQU52OF9RR21RRVh6VlpSRTlpY0hUa3kyWUtqNEFzbzR3X2V2dHlBQ0NHOVNJUGZJNm04aTlPaHJFUGwxaDNMbXVOV3pSXzE5RDNkWWw1VlhZRjZyLS1UQXJfTERnN2p0REFaX3hab3FPRWpNZENPMlRpYktoQ1FZcnhTcnJ6WVBYSGcwd2pVaWcxXy1oOVY2UnRwZjROalhyNEVjczVxVGxIVk9FLXV2NHFnLWctTGxYNk5MOXpNbDN3RjNoTXpDYUxnQ2tYUWR5bWlLd0dKSllzRXFwcm1vWl90bnVXREJuOGxUaUnSAfgBQVVfeXFMTWtUUjlOeWtMdnMyczdTVnBsWmZXWjVFcGx4dDJoWlBjRm1TNmxka1dwNUNmcUY0dnotWFlyRUVSN0pfYTVQX3I0ZTRLLXB2VTlHMV9WcjNNTHY0Ni0xSTZxa3lrbjJ4MkJ4Z1FvU21WS09WX1FZNG0xdmZycWxrV0E0dHRSZGZzMi12N2xXajZPcGxlWEk2MjBoSEdtVUZPbkJxWW1xVTA0OExrSFhDd0J5bUU2UmI5VnJWTTJxXzQwZkFrY3JrVHBrU09BLWVSdi1CUTlJQlVDTHpsUC0zVktRZWFlb21QUDVCbnVkejZiRG9mXzFwSHo?oc=5) — Business Today · 2026-12-09
+- [China shows 610 interceptor drones stopping a 400-drone swarm at Zhuhai](https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2MyeXBLUDFBaHd1UllhVWxVQTQ0bEQ3SmlESl9HYUd3aWctUk5fcUs3UmhRa0JNbGwyOC16U0ZrSjI0UGowQzZTczc3WUE5YXJOYmgtVU1RWENjYVBIbEpjajZmd0tmMTJaZmh3LS1yeDdZQW5hcWNyQjJCN2RhTFM4RDFfSzY3TXk2VE1abHpUek5yeUZj?oc=5) — MLQ.ai · 2026-12-13
+- [Inside the Mind of a Ukrainian AI Interceptor Drone](https://news.google.com/rss/articles/CBMicEFVX3lxTE4zVTlQX2U5MTVTN0xLeDB4Zy1GU2hZd0ZvUl9mejFaTHpSV2VxV29WZ1dUNUZkUVBsTU00RTNxaXllZEZndF83MEhWcXB5OG9VanBrLWNQOXdCZTZTQWR6S1Y4QlVaeVJhTmEyeG0zNnY?oc=5) — Eyes Only with Wes O'Donnell · 2026-12-13
+- [LIG D&A Unveils Mobile Counter-UAS Interception Systems](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRbmJGR3RkMmJDdlZRbTMyMXE0WjdiQWJSZFZ5eURWYTdGWnhZWmNTaWxtSGpFYjFXbFQ0T2JHekN6RktZaFAyQk1YYjNpd0JVcnJ6QkhyOVM?oc=5) — Israel Defense · 2026-12-13
+- [Ukrainian AI Interceptor Downs Jet-Powered Russian Geran-5 at 350+ mph in First Head-On Kill](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUU5FeW4xY2R1T1BHaEowTGNzRUxTelgyUGRfX2NzQzQzSjYtOHFScHJoZ0F1UzdKYmpXTVB0MGpKSnJzRHMySU14UTFtMWFrQXFqcS13cVVwWEIwRE1EN1dhOW9wc1c1X0NNOGFTbE9QeWpEUXBLU3A5dFRGMkloYk5tWE5TaV84UVVsUTNFaXFIclNhVjJJRTBLcjZFc0daWVFmbHJaeWQ2VkhWRmViVVBuaHdER3pseG1WdA?oc=5) — news.lavx.hu · 2026-12-12
 
-## Elektronik harp
-_Karıştırma ve aldatma, GPS ve iletişimi sahada çökertiyor_
+## FPV ve vurucu küçük dronlar
+_Birkaç yüz dolarlık dron tank ve topçu imha ediyor_
 
-- [Iran claims capturing Advanced US ‘Red Dragon’ Attack Drones amid Electronic Warfare](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQURpUlNVemdMNVFtTGp4eFZBamJpSXpJYnBtN0dhWEJ4VUZETEd6U2ZfSkFiZHQtcldnWEpvNU11VnNCNFh1RHo3d1hveFZXelZuTVdVWWtaS0t5cnFNNXc5a0Q2YWdNOVBEN2hfLWVkMGhNWGE5WUZIVTBWb1pEeGJENDY3U0w1Sk5nNXQ5cFY0WXBoZUVEbmdIRzlxRE5EQlkzQXlpWWV2U1lyZDZoZUlCZ29lamw4WnhtQ2RRV3VQOEp5?oc=5) — Daily Pakistan · 2026-12-12
-- [Iran Claims Its EW Landed 3 US Red Dragon Drones Built to Beat Jamming](https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHNwdGpQdVF3ajg0TXRHaUdRLW1BZXVhdkV5RFNLYWxYWWJxNWRVLWhFZllsaFY1dGtmUEpCTkRiTzkxNUdQMzAydHFVaWk3NjlhRFV6SUVNUzZ6bzRiYnNYMlNzOWhFbDFuU2hnQjQ4LWRJZDJiZDhwa1VfaTlzZU1qTlNkUQ?oc=5) — DroneXL · 2026-12-12
-- [Analysis | From downing to taking control of US drones: A shift in electronic warfare equation](https://news.google.com/rss/articles/CBMizgFBVV95cUxPam1XRHh4TnF3V1FWYUI4dVV6WWw5Q0xXdDlpR29Dc0VhY3VHaE9CT1NTdFBvTDRKcklVM2tjMUVzMjhpYTVQaF9mN1IzSmxkY2poZTlfb2VkRmJHS2RIN0VvVWVQdnlqR0c4NGlkTFB3VjFIT2xzX0Qyb0FhZjdXVUhxNjZXeU5kUEhXTmVTNGU1VUFPMGkyZG45RFpzR05RVGVKektaQkg1UEhwdFc1aFBQemJlTlhWLUF6RjJGUDlkdEgyUmJjaGZ1M3RXZw?oc=5) — Pars Today · 2026-12-12
-- [L3Harris Pushes Modular Electronic Warfare for Uncrewed Military Systems](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFJsb29ZT0gyc0lOSmlMQXhraFZTVGZxSTFuMFNXcmw1TXRPZXhHaXVKYlhheklqb2kzRy05VXd2X2x0VV9ULS1uU3BKYUZJSjhjLUVrQld5R1lXeW91aUtXTk9FNm1jb1BXcWpoWUhoUWpNelNVOXlLeDFBbFJfc2ZZX3gtakxfQl8weHBpSlF3M0F3MFVzVm13enlxQjhGdG80?oc=5) — The Defense Watch · 2026-12-09
+- [U.S. Marines train with Rogue 1 kamikaze drone in California](https://defence-blog.com/u-s-marines-train-with-rogue-1-kamikaze-drone-in-california/) — Defence Blog · 2026-12-13
 
 ## Yapay zekâ ve otonomi
 _Son metrelerde operatörsüz hedefe kilitlenme; karıştırmaya dayanıklılık_
 
-- [Tactical Adaptation in Ukraine: Drones, Fires, Armor, AI and Autonomy - YouTube](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CZkZhUmNNMUtYY2ViRGM2R29RWE8tZGJfMktwQlJKS2R3aDdXWXV2NG9VcWpWWUNKXzhj?oc=5) — Howl.Link · 2026-12-11
-- [Anduril UK Wins British Army Project NYX Loyal Wingman Contract](https://theaviationist.com/2026/12/10/anduril-uk-project-nyx/) — The Aviationist · 2026-12-10
-- [Epirus' microwave weapon zaps 29 drones, including 18-drone swarm](https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjhYdEtYMl9ieDctYWdqOTc5b2tNdGZSbXB0V0JXTkxfQTZpeTc2c3plMlh2N0NSeUJiNlZhcFZxQ0FXbGpTYjU4VWRsRmxTMVd0d2NySVJ6dTVJTl9hRE4zb2hFYi1LdjNrU0lCUVZPVG13SXZOejBMVHpQU1FJY2FGeWNaRUljU2U0Tw?oc=5) — Interesting Engineering · 2026-12-10
+- [Ukraine’s defence ministry says AI-enabled ground robots completed frontline missions in a world first](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2Q1aURJcVhST1NHRDlPcXN1MEV3WTlYVzRRRVBvbVAzZDhJeTJZUndObGJYb2lfdHgzTWZCQ3h1a0J5WHBEcmJ3OVFiZVE5ODBzcmlIU3BsbHhFTERCdl9CdU5kb1VYNzRSZVNzMm1tNDRGTV94QzdrSmdOY1B6ZGxCdWd2UlJpS0MzODFqVG1ONmhOQUs2anFaT0JHV2VZTWI3T0paTHNucmNwa0RCV2IwNkVvRVdnSlZyb05qbFdwWFU4N0JScU93?oc=5) — Defence Industry Europe · 2026-12-13
+- [China's CEC Shows 1,010-Drone Swarm Defense Drill at Airshow China, Pitting 610 Interceptors Against 400 Attackers](https://news.google.com/rss/articles/CBMidkFVX3lxTE1DOThjdjJUWGZQbU9rM3pSMTlTSXNqOUs5WWI4MUtTaEo5OW5DUlJnQ3h5MUwwRGdBYkR4NVoxTmZTNFB4WGVra2FiUFlWNHBHWGIycmRLNTc1Y0FrNFExcGpGZ3NJeklJMjhpQ0V2eHRVRTZHbXc?oc=5) — BigGo Finance · 2026-12-13
+- [Australia Pits Lasers, Machine Guns Against Swarming Drones](https://news.google.com/rss/articles/CBMingFBVV95cUxOWFBBTm0wZ09nTDBMT3NfbnZnMXhxdU41RjBPai1LMWZYVEwxS0ZyeFREVnFubl9GTVRSdkNSLVJkX0xQakY2TlhOWXJNTjY4R1FsQS1maE5HUFlONmZieVFMSkJPajlWUkQ2QnBUNVczaDZZbGpfVEhJelRpMmNQVjVNc01KTXJ0alBmWGJvOE8yT05XTVFISUdMS0diZw?oc=5) — The Defense Post · 2026-12-13
+- [U.S. Army tests kit that turns old Black Hawks into drones](https://defence-blog.com/u-s-army-tests-kit-that-turns-old-black-hawks-into-drones/) — Defence Blog · 2026-12-13
+- [British startup’s undersea autonomy software wins NATO spot](https://defence-blog.com/british-startups-undersea-autonomy-software-wins-nato-spot/) — Defence Blog · 2026-12-13
+- [China showcases a thousand-drone swarm showdown to counter mass drone raids](https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0RWRWo4WG1sYUlUcnZYTmdTS2tzVFV3a205bUt2RTItQVMzcnY1d3BEWV9NZ3Z6OXN2NHIxOGJDM2ptd0hBQWd1WG9QTmJQQ3pRWTFKV3h0TzY3ZnBOOWEySEtxQXlBcVEtQy1GdjFYUVpMVjFyam9QbGlKbkVraHo3aWRBZVlnTXhkaEVhdjk?oc=5) — Interesting Engineering · 2026-12-12
+- [Canik geleceğin teknoloji üreticilerini destekliyor](https://www.defenceturk.net/canik-gelecegin-teknoloji-ureticilerini-destekliyor) — DefenceTurk · 2026-12-12
 
 ## İnsansız deniz araçları
 _Donanması olmayan taraf, filoyu limana kapattı_
 
-- [Costa Invites Zelensky to Brussels on Dec. 17, Welcomes Possible Holiday Truce](https://www.kyivpost.com/post/92798) — Kyiv Post · 2026-12-12
-- [US Ambassador to NATO Calls Holiday Ceasefire ‘Good News’ for Broader Deal](https://www.kyivpost.com/post/92796) — Kyiv Post · 2026-12-12
-- [Macron Calls for Zelensky to Be Invited to Miami G20 Summit](https://www.kyivpost.com/post/92786) — Kyiv Post · 2026-12-12
-- [Putin Chose to Skip Miami G20 to Avoid Meeting Zelensky – Bloomberg](https://www.kyivpost.com/post/92783) — Kyiv Post · 2026-12-12
-- [Trump Raises Voice at Zelensky in Tense Call, Repeats Musk’s Claims – Axios](https://www.kyivpost.com/post/92775) — Kyiv Post · 2026-12-12
-- [Lithuania Will Use EU Presidency to Promote Ukraine’s Membership of Bloc](https://www.kyivpost.com/post/92774) — Kyiv Post · 2026-12-12
-- [Zelenskyy calls for 9-day ceasefire over holiday season](https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUVWS2N6d2RzZ2hqNGJreE5PMXNuS2NYSGZJclhGN3hrWlhPdk1xZk9mQ3dTU1NCb1VNLUJTQjduc1BtUHg5WmprZC0tby1QcUNzQ2dOcWE5N0tuM0gtR1pPc2NwVy1xLWtKZ0lQb0kyS0J4cVNraHZMU21idUVkQ1hUZ3hOdw?oc=5) — TVB · 2026-12-12
-- [Zelensky Renews Invitation to Trump to Visit Ukraine](https://www.kyivpost.com/post/92771) — Kyiv Post · 2026-12-12
-- [Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding](https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/) — Breaking Defense · 2026-12-12
-- [Russia Kills 26 in Bus Strikes Hours Before Putin Agrees to Holiday Ceasefires](https://www.kyivpost.com/post/92766) — Kyiv Post · 2026-12-12
-- [Kyiv Car Blast Suspect Identified as Retired Serviceman With Russia Ties](https://www.kyivpost.com/post/92728) — Kyiv Post · 2026-12-11
-- [Zelensky Welcomes Holiday Truce, Confirms Largest Prisoner Exchange Being Prepared](https://www.kyivpost.com/post/92758) — Kyiv Post · 2026-12-11
-- … ve 2 haber daha (`veri/`)
+- [Ukrainian ground robots ran a 17-hour route and a 20 km one, both with AI at the wheel, Ukraine’s Defense Ministry says](https://euromaidanpress.com/2026/12/13/ukrainian-ground-robots-ran-a-17-hour-route-and-a-20-km-one-both-with-ai-at-the-wheel-ukraines-defense-ministry-says/) — Euromaidan Press · 2026-12-13
+- [Poland Urges NATO Solidarity on Shooting Down Russian Missiles Over Ukraine](https://www.kyivpost.com/post/92838) — Kyiv Post · 2026-12-13
+- [Russian weapons moved in while civilians moved out of Oleshky—Kherson now takes at least 25% more attacks, Ukraine’s president says](https://euromaidanpress.com/2026/12/13/russian-weapons-moved-in-while-civilians-moved-out-of-oleshky-kherson-now-takes-at-least-25-more-attacks-ukraines-president-says/) — Euromaidan Press · 2026-12-13
+- [Trump Signs Stopgap Bill Averting Shutdown](https://www.kyivpost.com/post/92831) — Kyiv Post · 2026-12-13
+- [U.S. Air Force fighter drones join their first big exercise](https://defence-blog.com/u-s-air-force-fighter-drones-join-their-first-big-exercise/) — Defence Blog · 2026-12-13
+- [Putin Will Join Miami G20 Summit Virtually via Zoom](https://www.kyivpost.com/post/92819) — Kyiv Post · 2026-12-13
+- [Trump Says He Will Visit Ukraine Only After Peace Deal](https://www.kyivpost.com/post/92817) — Kyiv Post · 2026-12-13
+- [Trump Told Zelensky to ‘Go to Moscow’ and Signaled No New Patriot Missiles – FT](https://www.kyivpost.com/post/92815) — Kyiv Post · 2026-12-13
+- [The New York Times. . A car bomb attack in Kyiv on Friday was the first of its kind in the capital in nearly five years of full-scale war, raising questions on Russia’s new tactics against Ukraine. https://nytimes.visitlink.me/G4Zif3](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZnMjBtaVVOWlN3UmJTV21CVml4a20wTEhwZXhOVHliMUNRLUJvM2drYnlmd1NEdDg0dzlsdWNLckVhWGpRaEFsZHBacXVzM1N6YlBCOTAwMkhoWXpIXzF6V0Q1ZTFmemZvNXZCYnYwcEVCSW1lX2pTaVItMlpSMGZHUldyYWkxTVVCUDhpU1NiUXRGbHAtOFIwTXhfQTh0dmc?oc=5) — Facebook · 2026-12-11
+
+## İnsansız kara araçları
+_Lojistik, tahliye ve mayın döşeme robotlara geçiyor_
+
+- [Ukraine Says AI-Driven Ground Robots Completed Front-Line Combat and Supply Runs](https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3l4ZkxzVktLQk1vcmRzYW5KaG5NY1FJaVA5aGVGUi15ZGx4YWJTU3BST3p1Q3l2VVVMUzFrcVY2WTA4ZVZsd0RNTzBLNXJtN081VVZfUktZRWxKRWZ2VzY5SHotYmp2YTFfRUFLN0t3d1F4ZktKc19iRzRmM2UteHFGMlJ2Zw?oc=5) — Wisevoter · 2026-12-13
+- [Ukraine's battle-tested TerMIT ground robot goes into production in Germany under 2,000-unit order](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNemxXUXJrMzhDdGwyVThkd0NoaGxNMG5qRTFJWUhRYWt4Vi1TSmVESjNsajFFVGVrZ2NGbGdVUGJ4ZWVqN2JJXzdlVFRJbWdhNmQ1LVgyZjhGd3Ria2lvNlp2QzBmRzI1U2ZBeG1IVjd1cC1oVGEzUlBXZEhBQW95dDhELUxFLXp3dVlkSUFFeTFoMmR4d1A3clNNaUZfZ0JnMlZQdnJBd1lyMlUwdG5VVGM3cVNvSnhxSi1Wd2E2SkY5MVU?oc=5) — Defence Industry Europe · 2026-12-12
+- [Sırbistan’da mühimmat fabrikasında patlama](https://www.defenceturk.net/sirbistanda-muhimmat-fabrikasinda-patlama) — DefenceTurk · 2026-12-12
 
 ## Lazer ve mikrodalga silahları
 _Atış başı maliyet dolarlara iniyor_
 
-- [Adm. Daryl Caudle, the Navy’s top officer, wants every service working from one plan for laser weapons: “We need a cogent, coherent directed energy strategy amongst our armed forces”](https://news.google.com/rss/articles/CBMi2gJBVV95cUxQQzBzOTc5T0R5MzN4MXRVYUFiRUJzSTFIRURUSXBVbHhTZUM1c3pxRVhjdzJjQ2hLODVTdGNHbzVMSDg3eXVUT0RuVHNXOW41ZzJsQ0NEcnM1TnVKVjNnUDctOWdlcHBUN0w1UHNzZWxIRVFOT284RWNoVEc3Rk5hN19JcXZDRHU5YXFGaTd0MkdCWnNGdDA4bkt2aGd5dWVieVdsSTB0dmtENGJYVXBnMXZLYkNGUkROSFV6b1kzM0d6aUpKUU0zVktvUnZUaEh6aExwZmJkeVJuN2FqWlkzN3V1ZDQxSWwwNXdDc0pDdFhtTndKcGltR09FU3RQQlNqSUh2cXlTNnJ3bFRESFFpYUhUcmxwQk5ra2xQNlBsS25rbmJyTEZEckR0eElSNmRQZzNhQ0dpa1hHOG1NbEpUVXJoT25VaFN5TU94RWdCQUptdXZINVNTd0Fn?oc=5) — NewsBreak: Local News & Alerts · 2026-12-12
-- [Laser weapons system to guard over G20 summit to defend drone threats](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZW1wVVl5MXFpZ2V3SU8xQTZvczhHTGt5VWFyMmE5VGwzdnBoWTJGV2NQTlY3M3lUYU5RSXh4Rk5oY3EtVXdxYVBhWndlM25NWGR5NnRzTk5zVFBEOFpCbURveHBWQU95Mmc3eFVldndvRXp3MDdXeTRJUFBpaGYyZEE0TGdlVmNGNnZybUdQb0R2aS11ZU5YSnVNRkxGRGhYUzBwQnlB?oc=5) — Washington Examiner · 2026-12-12
+- [Laser weapons to be deployed in Miami to protect G20 summit from drones](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzBfMzVacG1Hb29kQ0lfelZmdGU2S2R6cnc3dEw2Q1NmaFRaMzQ3MjBZUWtyN3d6N1k5ZW93NVE5YW1kQlBJRkhmZUUyM1A3aUtzN1JtXzFkZzM3eU80Y1Itb0x0QzU5SlZ4bDQ5RHBtTDI5djluMHBBekU1ek5LU3EzZHhwZ09YY3V5Nk85MUZZMnVBeVRUenAyMGVlQXVhNG95N1BnN1BaMmFiZS1pWjB5Tjg?oc=5) — 1News.az · 2026-12-12
 
 ## Uzun menzilli dron ve füze kampanyaları
 _Ucuz uzun menzilli dronlar, rafineri ve üsleri cephenin çok gerisinde vuruyor_
 
-- [Drones and Missiles Strike Russian Missile Electronics and Chemical Plants](https://www.kyivpost.com/post/92779) — Kyiv Post · 2026-12-12
-- [Ukraine is forming a US-style permanent command for its strikes deep in Russia](https://euromaidanpress.com/2026/12/12/strike-command/) — Euromaidan Press · 2026-12-12
+- [‘Drop Shorts’ – Russian Cruise Missiles Failed to Reach Ukraine on Saturday](https://www.kyivpost.com/post/92814) — Kyiv Post · 2026-12-13
+
+## Uydu, iletişim ve ağlar
+_Starlink ve mesh ağları, komuta-kontrolü cebe sığdırdı_
+
+- [ROKETSAN ŞİMŞEK eklemeli imalat ile üretilecek](https://www.defenceturk.net/roketsan-simsek-eklemeli-imalat-ile-uretilecek) — DefenceTurk · 2026-12-12
 
 ## Diğer dron ve savunma teknolojisi
 _Hiçbir konu desenine girmeyen ama dron veya savunmayla açıkça ilgili haberler_
 
-- [Latvia Trains New Drone-Hunting Platoon With Live Explosive Interceptors](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcDg4VGdPSXB6dVRQQUcyd094RWJkaXBHVXh4dmwzbnUwcE5fV2sxY0xlUmJWZ0o3RTNRRVl3OTk1SWVfRHFZWVZ0aE5sem1QUFdoRzA5QzlXX1VDT09kdU5EZzBZM1JfZHItaG0yenBRNUlULXVMYnprejJ2SE85ZjlZVFQyNDdWdy16NTJkSFNDaG1mT2JLQlI3M19TWnZOWXZnc0Z5VjNhWWJuclhaRA?oc=5) — The Defense Post · 2026-12-12
-- [NDAA Stall Holds Up Hegseth's Drone Command Powers, Interceptor Buys](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2NTTUhqN2xjczZOQnR5MkJQNmQzLUNoWUYtS2lnVkhBTnZuX3B4bmR2YlVuUFpoT0JYQ05NWF9yVXl4RnIwSFBfSktjZ2NERkZGTXZweGF6ZlBLTllObkpmZlhGclF4VEppM1JQM3o4a1huNnFOZzg1dkxEY2lxT1dJdm1yQmJHdGF6YlFNcklzYmo0WVpHRWFvQQ?oc=5) — DroneXL · 2026-12-12
-- [Ukraine marks Ground Forces Day with arsenal transformed. Army approved more than 2,000 new weapon types in 2025, up from 110 in 2022, commander says](https://euromaidanpress.com/2026/12/12/ukraine-marks-ground-forces-day-with-arsenal-transformed-army-approved-more-than-2000-new-weapon-types-in-2025-up-from-110-in-2022-commander-says/) — Euromaidan Press · 2026-12-12
-- [At Least 11 Killed, Over 1,600 Injured as Serbia’s Baric Left in Ruins](https://www.kyivpost.com/post/92805) — Kyiv Post · 2026-12-12
-- [Serbia Does Not Rule Out Sabotage in Defense Plant Blast](https://www.kyivpost.com/post/92794) — Kyiv Post · 2026-12-12
-- [Putin Never Saw This Coming: Russia Is Importing Gasoline From Egypt and Morocco as Ukraine's Drones Knock Out Its Refineries](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUFVRNDVSaFY3WnZXX0ZqNGFHUlBVb2c3emlJTDJqbS1sTjdFeHhhUGZwanVlNUpCVDR1UEtFSGE1dVpzVXY4TXU5enVkT2Y1TDJCSGhBRmlkVnpmOFV0R0pTOFFqLVRMSnhFTURseGZxX0x0OThncVRPVmJYMWZ0WXkteVB6NGhsaHU0cGk2Vk5FR0JpYWZUQzJpOXloT2hlSDZLOS05aW9Zby1MWk9uTmc0ZUJvUVU3by1ud05IME5LVHhUdHh2RnJ5VEUwQUtvRVRIRUFCOV9hckhSWXRGQzFoRkozRklGSHp5VjNXS3RnUQ?oc=5) — National Security Journal · 2026-12-12
-- [Almanya’dan 3 Milyar Euroluk Dev Silah Paketi](https://www.savunmasanayist.com/almanyadan-3-milyar-euroluk-dev-silah-paketi/) — SavunmaSanayiST · 2026-12-12
-- [Russian Drone Attack on Dnipro Parking Lot Injures 3, Destroys 4 Trucks](https://www.kyivpost.com/post/92793) — Kyiv Post · 2026-12-12
-- [Albania rejects new drone allegations days after Rama-Lavrov meeting and demands independent probe](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblktNkVpSXQweXJJRTJBS0NpdERadmpVQlZjUV95OWNWTFdCUlRzX0huYkwtRnl0T0k0Z09KMHFOWlFTOEZRR3h0XzVyaEZWTGtyYWFDRnZXbEd6NVZyTTVGYnltNld2SEVBOENxdWJadk1JWkdlZVBHbTk1ekN2d0dEMEtnNXFaQkFvblJOWDlWbm1pcDhQb3NWSWxTTkx6X2tpanZTUzlMUQ?oc=5) — exit.al · 2026-12-12
-- [Kosovo buys its first air defense missile system from the U.S.](https://defence-blog.com/kosovo-buys-its-first-air-defense-missile-system-from-the-u-s/) — Defence Blog · 2026-12-12
-- [US Senate Passes Stopgap Bill to Avert Shutdown, Preserving Ukraine Aid](https://www.kyivpost.com/post/92784) — Kyiv Post · 2026-12-12
-- [Pasig trains K9 rescuers to use drones, electronic search tools](https://news.google.com/rss/articles/CBMimwFBVV95cUxNdGliQ19kZEpqbmlYejk4Z0tfOTJBdF8yLThlUnBkdzJXSTktNkR1bFlXWGNWRFpyWG5BeTZlRi1zVG1ZSXZvcnJ3TTdPOUJjNWFIbE9YSU0wNzR5UXhabzNzNmU0amJhRU5UOVVKUV9IbXNFblBNT3VFMk1mcE5yMXdGMFljZGgxWE1pN1loMmU0NkEzVWFtSzl6VQ?oc=5) — Newsbytes.PH · 2026-12-12
-- … ve 19 haber daha (`veri/`)
+- [Why is Ukraine having difficulty neutralizing the newest Russian K5-K drone?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQWVNkMHRaXzlCVzdkMC1EZjRvd3FmRi15ZzJOMWJabWVMcDFHUE1JVmdsOUE0Q3hLMUQxLU9FWWZMYjRNdVJqbnRHbHZ3b05PbjdBSmVIcjY5RXN4QXRsNjFCTWJ1eVhyZDlyWkIzNWJwYzNYblBBcTlILVQwZXhJdlNNZmtGSm53U1cxendpLUh1cjZuUXUtbzRPNnVTYXZjMDdLLVV0eklUZG12MnBfQVhmR0NuZw?oc=5) — www.cna.al · 2026-12-13
+- [Fresh air defense deliveries are coming to Ukraine against Russia—Berlin keeps the senders and the systems under wraps](https://euromaidanpress.com/2026/12/13/fresh-air-defense-deliveries-are-coming-to-ukraine-against-russia-berlin-keeps-the-senders-and-the-systems-under-wraps/) — Euromaidan Press · 2026-12-13
+- [ABD’den Avustralya’ya hipersonik test platformu siparişi](https://www.defenceturk.net/abdden-avustralyaya-hipersonik-test-platformu-siparisi) — DefenceTurk · 2026-12-13
+- ["Drone wreckage" bearing Cyrillic marking found on Greek beach](https://news.google.com/rss/articles/CBMicEFVX3lxTE92MkdjWEttTmxNQmt6dkdSNnVZZmoxb0d1QkZ0YkM3dkZuc3NIQ296Q1lIZFJtNkRPdm1jbkYyd05sN0NvdFlzOWFnWE95dEFzZ1ZPcDlmc2g4RDZIelZPWk1zT1dSeThNamRRVU42NDXSAXBBVV95cUxPdjJHY1hLbU5sTUJrenZHUjZ1WWZqMW9HdUJGdGJDN3ZGbnNzSENvekNZSGRSbTZET3ZtY25GMndObDdDb3RZczlhZ1hPeXRBc2dWT3A5ZnNoOEQ2SHpWT1pNc09XUnk4TWpkUVVONjQ1?oc=5) — Українська правда · 2026-12-13
+- [L3Harris Successfully Tests RF-Guided Missile for VAMPIRE System](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HSUpJOVd6eG1xekwwWlQxRk1ST0xRX3F3d0NMU0c2REtLZ25vV05EdWEyV0QwSmQ2NEc0VU13SjQzLVRaR3RsWEtzcHp0STBSZ1JEbVl4NS0?oc=5) — Israel Defense · 2026-12-13
+- [Missile War Monitor: Ukraine hits the plant that makes Iskander circuit boards 700 km inside Russia](https://news.google.com/rss/articles/CBMikwFBVV95cUxPS19KZlFLN2d5WndoZmR6eXhQXzFvWUs0c3Z1ajVkYWlHZlA2YnZ3SkR2c2VqeENMY2d1eVBmYmQzaElLLXFMaWRyWmVWdVRIQVhTSGIwckYyT2RIaWdUM2NwOTVtX2FHZU4taEVVREJPUkRraHdqLXJrY3Q3M29BblBldzVsbTd4czV3a0U5RjU5bGs?oc=5) — Yahoo · 2026-12-13
+- [German Facility Producing Ukrainian ‘Bars’ Drones Targeted by Cyberattack](https://www.kyivpost.com/post/92832) — Kyiv Post · 2026-12-13
+- [Rubio demands Ukraine’s gratitude—for the missiles the US is not sending](https://euromaidanpress.com/2026/12/13/rubio-demands-ukraines-gratitude-for-the-missiles-the-us-is-not-sending/) — Euromaidan Press · 2026-12-13
+- [Russia Places Nuclear-Capable Sarmat ICBM System on Combat Duty](https://www.kyivpost.com/post/92847) — Kyiv Post · 2026-12-13
+- [How Ukraine Can Turn Defense Innovation Into Industrial Growth](https://www.kyivpost.com/opinion/92702) — Kyiv Post · 2026-12-13
+- [NATO Membership Most Cost-Effective Security Guarantee for Ukraine](https://www.kyivpost.com/post/92844) — Kyiv Post · 2026-12-13
+- [Russian drone strike burns a Sviatohirsk monastery church belonging to Moscow’s patriarchate near a town Russia claimed but never captured](https://euromaidanpress.com/2026/12/13/russian-drone-strike-burns-a-sviatohirsk-monastery-church-belonging-to-moscows-patriarchate-near-a-town-russia-claimed-but-never-captured/) — Euromaidan Press · 2026-12-13
+- … ve 25 haber daha (`veri/`)
 
 ---
-Akış: 25 çalıştı, 1 düştü (DefenceTurk: HTTPError). Kırmızı çizgi kapısında elenen: 2 sızıntı.
+Akış: 26 çalıştı. Kırmızı çizgi kapısında elenen: yok.
