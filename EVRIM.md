@@ -4,20 +4,20 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 
 | Konu | H40 | H41 | H42 | H43 | H44 | H45 | H46 | H47 | H48 | H49 | H50 | H51 | Toplam |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 10 | 4 | 8 | 3 | 44 |
+| Fiber optik dronlar |  |  |  |  |  |  | 1 | 18 | 10 | 4 | 8 | 4 | 45 |
 | Akustik ve pasif tespit |  |  |  |  |  |  | 3 | 9 | 3 | 1 | 5 | 3 | 24 |
 | Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 75 | 562 |
-| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 14 | 84 |
-| Elektronik harp |  |  |  |  |  |  |  | 11 | 15 | 21 | 26 | 15 | 88 |
-| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 62 | 121 | 48 | 327 |
-| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 73 | 453 |
-| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 23 | 145 |
+| FPV ve vurucu küçük dronlar | 1 |  |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 15 | 85 |
+| Elektronik harp |  |  |  |  |  |  |  | 11 | 15 | 21 | 26 | 16 | 89 |
+| Yapay zekâ ve otonomi | 1 | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 62 | 121 | 49 | 328 |
+| İnsansız deniz araçları |  |  |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 81 | 461 |
+| İnsansız kara araçları |  |  | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 25 | 147 |
 | Lazer ve mikrodalga silahları |  |  |  |  |  |  | 3 | 19 | 16 | 18 | 27 | 22 | 105 |
-| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 29 | 217 |
-| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 10 | 65 |
+| Uzun menzilli dron ve füze kampanyaları |  | 1 | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 32 | 220 |
+| Uydu, iletişim ve ağlar |  | 2 |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 11 | 66 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  |  | 1 | 1 | 3 |  | 1 |  | 6 |
-| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 13 | 74 |
-| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 401 | 2174 |
+| Üretim, maliyet ve ölçek |  |  |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 14 | 75 |
+| Diğer dron ve savunma teknolojisi | 5 | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 415 | 2188 |
 
 ## Her konunun arşivdeki en eski haberi
 
