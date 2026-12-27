@@ -6,18 +6,18 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Fiber optik dronlar |  |  |  |  |  | 1 | 18 | 10 | 4 | 8 | 4 | 4 | 49 |
 | Akustik ve pasif tespit |  |  |  |  |  | 3 | 9 | 3 | 1 | 5 | 3 | 2 | 26 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 83 | 68 | 638 |
-| FPV ve vurucu küçük dronlar |  |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 16 | 21 | 107 |
-| Elektronik harp |  |  |  |  |  |  | 11 | 15 | 21 | 26 | 16 | 25 | 114 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 83 | 73 | 643 |
+| FPV ve vurucu küçük dronlar |  |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 16 | 23 | 109 |
+| Elektronik harp |  |  |  |  |  |  | 11 | 15 | 21 | 26 | 16 | 28 | 117 |
 | Yapay zekâ ve otonomi | 2 | 1 | 1 |  |  | 5 | 38 | 48 | 62 | 121 | 50 | 29 | 358 |
-| İnsansız deniz araçları |  |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 101 | 61 | 542 |
-| İnsansız kara araçları |  | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 26 | 46 | 194 |
-| Lazer ve mikrodalga silahları |  |  |  |  |  | 3 | 19 | 16 | 18 | 27 | 24 | 15 | 122 |
-| Uzun menzilli dron ve füze kampanyaları | 1 | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 38 | 24 | 250 |
-| Uydu, iletişim ve ağlar | 2 |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 13 | 26 | 94 |
+| İnsansız deniz araçları |  |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 101 | 64 | 545 |
+| İnsansız kara araçları |  | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 26 | 48 | 196 |
+| Lazer ve mikrodalga silahları |  |  |  |  |  | 3 | 19 | 16 | 18 | 27 | 24 | 16 | 123 |
+| Uzun menzilli dron ve füze kampanyaları | 1 | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 38 | 25 | 251 |
+| Uydu, iletişim ve ağlar | 2 |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 13 | 29 | 97 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  |  | 1 | 1 | 3 |  | 1 |  | 1 | 7 |
 | Üretim, maliyet ve ölçek |  |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 15 | 19 | 95 |
-| Diğer dron ve savunma teknolojisi | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 492 | 371 | 2636 |
+| Diğer dron ve savunma teknolojisi | 4 | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 492 | 399 | 2664 |
 
 ## Her konunun arşivdeki en eski haberi
 
