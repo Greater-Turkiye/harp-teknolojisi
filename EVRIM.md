@@ -6,18 +6,18 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Fiber optik dronlar |  |  |  |  | 1 | 18 | 10 | 4 | 8 | 4 | 4 | 1 | 50 |
 | Akustik ve pasif tespit |  |  |  |  | 3 | 9 | 3 | 1 | 5 | 3 | 2 |  | 26 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 83 | 75 | 13 | 658 |
-| FPV ve vurucu küçük dronlar |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 16 | 23 | 1 | 110 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 83 | 76 | 17 | 663 |
+| FPV ve vurucu küçük dronlar |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 16 | 24 | 3 | 113 |
 | Elektronik harp |  |  |  |  |  | 11 | 15 | 21 | 26 | 16 | 29 | 5 | 123 |
 | Yapay zekâ ve otonomi | 1 | 1 |  |  | 5 | 38 | 48 | 62 | 121 | 50 | 31 | 3 | 363 |
-| İnsansız deniz araçları |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 101 | 66 | 7 | 554 |
-| İnsansız kara araçları | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 26 | 49 |  | 197 |
+| İnsansız deniz araçları |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 101 | 67 | 10 | 558 |
+| İnsansız kara araçları | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 26 | 49 | 3 | 200 |
 | Lazer ve mikrodalga silahları |  |  |  |  | 3 | 19 | 16 | 18 | 27 | 24 | 16 | 6 | 129 |
-| Uzun menzilli dron ve füze kampanyaları | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 38 | 26 | 3 | 255 |
+| Uzun menzilli dron ve füze kampanyaları | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 38 | 26 | 4 | 256 |
 | Uydu, iletişim ve ağlar |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 13 | 30 | 1 | 99 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  | 1 | 1 | 3 |  | 1 |  | 1 |  | 7 |
-| Üretim, maliyet ve ölçek |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 15 | 19 |  | 95 |
-| Diğer dron ve savunma teknolojisi | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 492 | 413 | 62 | 2740 |
+| Üretim, maliyet ve ölçek |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 15 | 20 | 1 | 97 |
+| Diğer dron ve savunma teknolojisi | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 492 | 421 | 104 | 2790 |
 
 ## Her konunun arşivdeki en eski haberi
 
