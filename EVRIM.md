@@ -6,18 +6,18 @@ Her konunun haftalık haber sayısı (yayın tarihine göre, son 12 hafta). Say�
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Fiber optik dronlar |  |  |  |  | 1 | 18 | 10 | 4 | 8 | 4 | 4 | 1 | 50 |
 | Akustik ve pasif tespit |  |  |  |  | 3 | 9 | 3 | 1 | 5 | 3 | 2 | 1 | 27 |
-| Önleyici dronlar ve ucuz hava savunma |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 83 | 78 | 34 | 682 |
+| Önleyici dronlar ve ucuz hava savunma |  |  |  |  | 6 | 77 | 140 | 102 | 162 | 83 | 78 | 36 | 684 |
 | FPV ve vurucu küçük dronlar |  |  |  |  | 3 | 18 | 19 | 15 | 14 | 16 | 24 | 4 | 114 |
-| Elektronik harp |  |  |  |  |  | 11 | 15 | 21 | 26 | 16 | 30 | 11 | 130 |
-| Yapay zekâ ve otonomi | 1 | 1 |  |  | 5 | 38 | 48 | 62 | 121 | 50 | 32 | 12 | 373 |
-| İnsansız deniz araçları |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 101 | 68 | 24 | 573 |
+| Elektronik harp |  |  |  |  |  | 11 | 15 | 21 | 26 | 16 | 30 | 12 | 131 |
+| Yapay zekâ ve otonomi | 1 | 1 |  |  | 5 | 38 | 48 | 62 | 121 | 50 | 32 | 15 | 376 |
+| İnsansız deniz araçları |  |  |  |  | 5 | 75 | 115 | 101 | 84 | 101 | 68 | 31 | 580 |
 | İnsansız kara araçları | 1 |  |  |  | 1 | 19 | 36 | 35 | 30 | 26 | 49 | 5 | 202 |
-| Lazer ve mikrodalga silahları |  |  |  |  | 3 | 19 | 16 | 18 | 27 | 24 | 16 | 10 | 133 |
-| Uzun menzilli dron ve füze kampanyaları | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 38 | 27 | 14 | 267 |
-| Uydu, iletişim ve ağlar |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 13 | 31 | 6 | 105 |
+| Lazer ve mikrodalga silahları |  |  |  |  | 3 | 19 | 16 | 18 | 27 | 24 | 16 | 11 | 134 |
+| Uzun menzilli dron ve füze kampanyaları | 1 |  |  |  | 3 | 37 | 75 | 42 | 29 | 38 | 27 | 16 | 269 |
+| Uydu, iletişim ve ağlar |  |  |  |  | 1 | 14 | 8 | 16 | 14 | 13 | 31 | 8 | 107 |
 | Zırhın cevabı: kafesler, ağlar, aktif koruma |  |  |  |  | 1 | 1 | 3 |  | 1 |  | 1 | 1 | 8 |
-| Üretim, maliyet ve ölçek |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 15 | 20 | 6 | 102 |
-| Diğer dron ve savunma teknolojisi | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 492 | 429 | 235 | 2929 |
+| Üretim, maliyet ve ölçek |  |  |  |  | 1 | 13 | 15 | 21 | 11 | 15 | 20 | 7 | 103 |
+| Diğer dron ve savunma teknolojisi | 7 | 4 | 6 | 4 | 38 | 217 | 466 | 505 | 517 | 492 | 430 | 269 | 2964 |
 
 ## Her konunun arşivdeki en eski haberi
 
